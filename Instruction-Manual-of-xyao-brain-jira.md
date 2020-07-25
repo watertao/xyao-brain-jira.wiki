@@ -1,4 +1,5 @@
 **xyao-brain-jira** 是 [wechaty-plugin-xyao](https://github.com/watertao/wechaty-plugin-xyao) 的 brain 模块，用于处理 atlassian JIRA 及 Confluence 相关的事务，包括查询版本或冲刺的进度，查询项目组成员的工时登录情况，校验不合格的审计项，设置定时提醒工时登录，临期告警等功能。
+> 注意：由于不同企业的 JIRA 和 Confluence 版本及二次开发不同，会导致本模块的部分指令执行失败，可自行 clone 本项目源码做改造。 
 
 # brain identifier
 `jira`
