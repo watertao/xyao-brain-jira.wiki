@@ -3,6 +3,7 @@
 # brain identifier
 `jira`
 
+> 注意：在使用本模块所支持的指令时需要加上此前缀，比如 `jira:bind-project`
 
 # Supported Instructions
 
